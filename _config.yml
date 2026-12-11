@@ -179,6 +179,9 @@ exclude:
   - _pages/talkmap.html
   - _pages/terms.md
   - _pages/year-archive.html
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - files/bibtex1.bib
   - files/paper1.pdf
   - files/paper2.pdf
   - files/paper3.pdf

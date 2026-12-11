@@ -2,6 +2,7 @@
 layout: academic
 title: "Curriculum vitæ"
 permalink: /cv/
+description: "Curriculum vitæ of Baptiste Ferrere: doctoral research, research visits, education, internships and scientific service."
 kicker: Background & experience
 intro: "Applied mathematics, statistics and interpretable machine learning."
 redirect_from:
@@ -12,6 +13,14 @@ redirect_from:
 <section class="content-section" aria-labelledby="doctoral-heading">
   <div class="section-heading"><h2 id="doctoral-heading">Doctoral research</h2></div>
   <article class="timeline-item"><span class="timeline-date">Dec 2024–</span><div><h3>Ph.D. in Applied Mathematics</h3><p>Université de Toulouse &amp; EDF R&amp;D · CIFRE partnership</p><p class="timeline-detail">Functional decompositions and nonparametric interaction models for explainable machine learning under dependent inputs.</p><p class="timeline-detail">Academic supervisors: Fabrice Gamboa and Jean-Michel Loubes.<br>Industrial supervisors: Nicolas Bousquet and Joseph Muré.</p></div></article>
+</section>
+
+<section class="content-section" aria-labelledby="visits-heading">
+  <div class="section-heading"><h2 id="visits-heading">Research visits</h2></div>
+  <div class="timeline">
+    <article class="timeline-item"><span class="timeline-date">Jun 2027</span><div><h3>Institute of Statistical Mathematics (ISM)</h3><p>Tokyo, Japan · Planned one-month visit</p><p class="timeline-detail">Research stay with Kenji Fukumizu.</p></div></article>
+    <article class="timeline-item"><span class="timeline-date">Oct 2026</span><div><h3>Université du Québec à Montréal (UQAM)</h3><p>Montréal, Canada · One-month visit</p><p class="timeline-detail">Interpretability and fairness, with Marouane Il Idrissi, Arthur Charpentier, Lucas Offroy and Fanny Jourdan.</p></div></article>
+  </div>
 </section>
 
 <section class="content-section" aria-labelledby="education-heading">
@@ -34,6 +43,11 @@ redirect_from:
 <section class="content-section" aria-labelledby="teaching-heading">
   <div class="section-heading"><h2 id="teaching-heading">Teaching</h2></div>
   <article class="timeline-item"><span class="timeline-date">2026</span><div><h3>Statistics and Machine Learning</h3><p>Teaching Assistant · CentraleSupélec, Paris-Saclay</p></div></article>
+</section>
+
+<section class="content-section" aria-labelledby="service-heading">
+  <div class="section-heading"><h2 id="service-heading">Scientific service</h2></div>
+  <article class="timeline-item"><span class="timeline-date">2026–2027</span><div><h3>Conference reviewer</h3><p>NeurIPS 2026 · ICLR 2027 · AISTATS 2027</p></div></article>
 </section>
 
 <section class="content-section" aria-labelledby="skills-heading">

@@ -6,6 +6,7 @@ summary: "A closed-form functional ANOVA for categorical models, including depen
 selected: true
 selected_order: 2
 highlight: "Oral presentation"
+arxivurl: 'https://arxiv.org/abs/2603.02673'
 codeurl: 'https://github.com/BapFr/Exact-Functional-ANOVA-Decomposition-for-Categorical-Inputs-Models'
 oralurl: 'https://icml.cc/virtual/2026/oral/71107'
 slidesurl: 'https://icml.cc/media/icml-2026/Slides/71107_ffAzlBv.pdf'

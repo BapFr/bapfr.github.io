@@ -1,6 +1,11 @@
 # Professional information from the CV provided in October 2026.
 # These entries list scientific events; they do not imply an invited talk.
 events:
+  - name: "STATQAM Seminar — Generalized Functional ANOVA: A Complete Theoretical Framework"
+    date: "2026-10-22"
+    month: Oct
+    year: "2026"
+    location: "UQAM, Montréal, Canada"
   - name: "International Conference on Machine Learning (ICML 2026) — Oral presentation"
     date: "2026-07-08"
     month: Jul

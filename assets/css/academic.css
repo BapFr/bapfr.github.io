@@ -110,6 +110,7 @@ strong { color: var(--text); font-weight: 550; }
 .publication-year { font: 12px/1.6 var(--mono); color: var(--muted); padding-bottom: 12px; border-bottom: 1px solid var(--line); margin: 38px 0 0; }
 .publication-year:first-child { margin-top: 0; }
 .publication-group + .publication-group { margin-top: 42px; }
+.page-intro + .publication-group { margin-top: 38px; }
 .back-link { display: inline-block; font-size: 12px; margin-bottom: 30px; }
 .paper-heading h1 { font-size: clamp(29px, 3.2vw, 38px); line-height: 1.3; letter-spacing: -.035em; }
 .paper-heading .paper-authors { font-size: 13px; }
@@ -165,7 +166,7 @@ strong { color: var(--text); font-weight: 550; }
   .profile-affiliations { font-size: 11px; margin-bottom: 7px; }
   .profile-affiliations br { display: none; }
   .affiliation-separator { display: inline; color: var(--muted); }
-  .profile-location { font-size: 10px; margin-bottom: 0; }
+  .profile-location { font-size: 11px; margin-bottom: 0; }
   .profile-location .icon { width: 13px; height: 13px; flex-basis: 13px; }
   .profile-info { display: contents; }
   .profile-role, .profile-affiliations, .profile-location { grid-column: 2; }
@@ -174,38 +175,40 @@ strong { color: var(--text); font-weight: 550; }
   .profile-location { grid-row: 1; margin-top: 94px; align-self: start; }
   .cv-link { grid-column: 1 / -1; width: fit-content; padding: 7px 11px; font-size: 11px; grid-row: 2; }
   .file-label { margin-left: 8px; }
-  .profile-links { grid-column: 1 / -1; grid-row: 3; display: flex; flex-wrap: wrap; gap: 8px 20px; margin: -11px 0 0; }
-  .profile-links a { font-size: 10px; gap: 6px; }
+  .profile-links { grid-column: 1 / -1; grid-row: 3; display: flex; flex-wrap: wrap; gap: 8px 14px; margin: -11px 0 0; }
+  .profile-links a { font-size: 11px; gap: 6px; }
   .profile-links .icon { width: 14px; height: 14px; flex-basis: 14px; }
   .profile-links a > span { display: none; }
   .profile-note { display: none; }
-  .eyebrow { font-size: 9px; letter-spacing: .09em; margin-bottom: 13px; }
+  .eyebrow { font-size: 11px; letter-spacing: .09em; margin-bottom: 13px; }
   h1, .page-heading h1 { font-size: 37px; }
   .home-subtitle { font-size: 18px; margin-bottom: 22px; }
   .introduction { font-size: 15px; }
   .advisors { gap: 20px; margin-top: 25px; padding-left: 14px; }
-  .advisors dt { font-size: 8px; }
-  .advisors dd { font-size: 11px; }
+  .advisors dt { font-size: 11px; }
+  .advisors dd { font-size: 13px; }
   .content-section { margin-top: 38px; }
   h2 { font-size: 21px; }
   .section-heading { gap: 10px; }
   .section-heading h2 { gap: 9px; }
-  .section-link { font-size: 10px; }
-  .news-list li { grid-template-columns: 65px minmax(0,1fr); gap: 10px; font-size: 12px; }
-  .news-list time { font-size: 9px; }
+  .section-link { font-size: 12px; }
+  .news-list li { grid-template-columns: 65px minmax(0,1fr); gap: 10px; font-size: 13px; }
+  .news-list time { font-size: 11px; }
   .research-paper h3 { font-size: 17px; }
-  .paper-authors { font-size: 10px; }
-  .paper-summary { font-size: 12px; }
-  .paper-meta { font-size: 9px; }
+  .paper-authors { font-size: 12px; }
+  .paper-summary { font-size: 14px; }
+  .paper-meta { font-size: 11px; }
+  .paper-distinction, .section-number, .file-label, .publication-year, .skills h3, .cv-download small, .footer-inner p { font-size: 11px; }
+  .research-topics p, .news-archive, .timeline-item .timeline-detail, .event-location { font-size: 13px; }
   .research-topics { grid-template-columns: 1fr; gap: 22px; }
   .research-topics article { display: grid; grid-template-columns: 30px minmax(0,1fr); gap: 2px 15px; }
   .topic-symbol { grid-row: 1 / 3; margin: 0; }
   .research-topics h3 { margin-bottom: 4px; }
   .research-topics p { grid-column: 2; }
   .timeline-item { grid-template-columns: 74px minmax(0,1fr); gap: 15px; }
-  .timeline-date { font-size: 9px; }
+  .timeline-date { font-size: 11px; }
   .timeline-item h3 { font-size: 14px; }
-  .timeline-item p { font-size: 12px; }
+  .timeline-item p { font-size: 13px; }
   .paper-heading h1 { font-size: 30px; }
   .footer-inner { display: block; padding-block: 22px; }
   .footer-inner p + p { margin-top: 8px; }
