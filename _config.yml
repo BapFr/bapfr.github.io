@@ -179,6 +179,12 @@ exclude:
   - _pages/talkmap.html
   - _pages/terms.md
   - _pages/year-archive.html
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - markdown_generator
   - talkmap
   - "*.sublime-project"

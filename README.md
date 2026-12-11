@@ -13,8 +13,9 @@ I am a PhD student in Mathematics at Université de Toulouse, working in collabo
 The site includes:
 - An overview of my research and academic background
 - A CV
-- Teaching activities (coming soon)
-- Future publications and talks (coming soon)
+- Publications and preprints
+- Talks and scientific events
+- Teaching activities
 
 ## Contact
 
