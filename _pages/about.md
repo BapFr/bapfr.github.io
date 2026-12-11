@@ -51,9 +51,9 @@ redirect_from:
 <section class="content-section" aria-labelledby="research-heading">
   <div class="section-heading"><h2 id="research-heading"><span class="section-number" aria-hidden="true">03</span>Research directions</h2></div>
   <div class="research-topics">
-    <article><span class="topic-symbol" aria-hidden="true">ℒ</span><h3>Statistical learning theory</h3><p>Statistical guarantees for nonparametric models, including minimax rates for additive regression under unknown dependent designs.</p></article>
-    <article><span class="topic-symbol" aria-hidden="true">ƒ</span><h3>Nonparametric interaction models</h3><p>Representation and estimation of main effects and higher-order interactions using functional decompositions and generalized ANOVA.</p></article>
-    <article><span class="topic-symbol" aria-hidden="true">φ</span><h3>Interpretability &amp; UQ</h3><p>Functional decompositions for model interpretability and uncertainty quantification; ongoing work on interactions in transformer architectures.</p></article>
+    <article><h3>Tabular Interpretability</h3><p>Fast, reliable and model-agnostic post-hoc explanations for tabular models, accounting for dependence between features. I also aim to build models that are interpretable by design, from neural networks to tabular foundation models.</p></article>
+    <article><h3>Mechanistic Interpretability</h3><p>Understanding what very deep transformers, such as large language models, compute internally. I am interested in their latent layers and hidden activations, and in dissecting sparse autoencoders (SAEs) to understand the features they learn.</p></article>
+    <article><h3>Theoretical Guarantees</h3><p>Grounding interpretability in mathematics and statistics: when is a decomposition well defined, and how accurately can it be estimated from data? This includes explicit functional ANOVA representations and minimax rates under dependent inputs.</p></article>
   </div>
 </section>
 

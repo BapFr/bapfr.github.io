@@ -98,7 +98,6 @@ strong { color: var(--text); font-weight: 550; }
 .paper-links { display: flex; flex-wrap: wrap; align-items: center; column-gap: 20px; row-gap: 8px; font-size: 12px; }
 .paper-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 24px; }
 .research-topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; padding-top: 22px; }
-.topic-symbol { color: var(--blue); font: italic 24px Georgia, serif; display: block; margin-bottom: 15px; }
 .research-topics h3 { font-size: 14px; line-height: 1.5; margin: 0 0 9px; }
 .research-topics p { font-size: 12px; color: var(--muted); line-height: 1.8; margin: 0; }
 .background-note { padding-top: 22px; font-size: 13px; line-height: 1.9; }
@@ -201,10 +200,7 @@ strong { color: var(--text); font-weight: 550; }
   .paper-distinction, .section-number, .file-label, .publication-year, .skills h3, .cv-download small, .footer-inner p { font-size: 11px; }
   .research-topics p, .news-archive, .timeline-item .timeline-detail, .event-location { font-size: 13px; }
   .research-topics { grid-template-columns: 1fr; gap: 22px; }
-  .research-topics article { display: grid; grid-template-columns: 30px minmax(0,1fr); gap: 2px 15px; }
-  .topic-symbol { grid-row: 1 / 3; margin: 0; }
   .research-topics h3 { margin-bottom: 4px; }
-  .research-topics p { grid-column: 2; }
   .timeline-item { grid-template-columns: 74px minmax(0,1fr); gap: 15px; }
   .timeline-date { font-size: 11px; }
   .timeline-item h3 { font-size: 14px; }
