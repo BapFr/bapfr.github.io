@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b0d10">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
+    <script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.setAttribute('data-theme',t);d.className+=' js'})();</script>
     {% if page.home %}
       <title>{{ site.title }}</title>
     {% else %}
@@ -32,6 +33,7 @@
           {% for link in site.data.navigation.main %}
             <a href="{{ link.url | relative_url }}"{% if page.url == link.url or page.collection == 'publications' and link.url == '/publications/' %} aria-current="page"{% endif %}>{{ link.title }}</a>
           {% endfor %}
+          <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode"><span class="icon-sun">{% include academic-icon.html name="sun" %}</span><span class="icon-moon">{% include academic-icon.html name="moon" %}</span></button>
         </nav>
       </div>
     </header>
@@ -54,5 +56,6 @@
         <p><a href="https://github.com/{{ site.repository }}">Source</a><span aria-hidden="true"> · </span><a href="https://jekyllrb.com/">Jekyll</a><span aria-hidden="true"> · </span><a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></p>
       </div>
     </footer>
+    <script>(function(){var d=document.documentElement,b=document.querySelector('.theme-toggle'),m=document.querySelector('meta[name="theme-color"]'),q=matchMedia('(prefers-color-scheme: light)');function set(t,save){d.setAttribute('data-theme',t);m.setAttribute('content',t==='light'?'#fbfbfa':'#0b0d10');b.setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode');if(save){try{localStorage.setItem('theme',t)}catch(e){}}}set(d.getAttribute('data-theme'));b.addEventListener('click',function(){set(d.getAttribute('data-theme')==='light'?'dark':'light',true)});var f=function(e){var s;try{s=localStorage.getItem('theme')}catch(x){}if(!s)set(e.matches?'light':'dark')};q.addEventListener?q.addEventListener('change',f):q.addListener(f)})();</script>
   </body>
 </html>
