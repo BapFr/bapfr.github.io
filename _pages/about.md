@@ -17,15 +17,15 @@ redirect_from:
 
 <div class="introduction">
   <p>I am a Ph.D. student in Applied Mathematics at <a href="https://www.univ-tlse3.fr/">Université de Toulouse</a>, in collaboration with <a href="https://www.edf.fr/en/the-edf-group/who-we-are/activities/research-and-development">EDF R&amp;D</a> through a CIFRE partnership.</p>
-  <p>My research lies at the intersection of <strong>nonparametric interaction models</strong>, <strong>statistical learning theory</strong> and <strong>interpretability</strong>.</p>
+  <p>My research lies at the intersection of <strong>machine learning theory</strong> and <strong>interpretability</strong>.</p>
   <p>I am deeply interested in the theoretical and mathematical foundations of machine learning. I particularly enjoy developing methods grounded in statistical learning theory, functional decompositions and functional analysis, and using them to address concrete problems in explainable AI.</p>
   <p>I study how to represent and estimate individual effects and interactions between variables, particularly when the inputs are dependent and their distribution is unknown.</p>
   <p>My recent contributions include explicit representations for generalized functional ANOVA and minimax guarantees for additive regression under unknown dependent designs.</p>
 </div>
 
 <dl class="advisors">
-  <div><dt>Academic supervisors</dt><dd><a href="https://www.math.univ-toulouse.fr/~gamboa/">Fabrice Gamboa</a><br><a href="https://jmltoulouse.github.io/jmloubes/">Jean-Michel Loubes</a></dd></div>
-  <div><dt>Industrial supervisors · EDF</dt><dd><a href="https://bousquet-n.github.io/research/">Nicolas Bousquet</a><br><a href="https://josephmure.wordpress.com/">Joseph Muré</a></dd></div>
+  <div><dt>Ph.D. advisors</dt><dd><a href="https://www.math.univ-toulouse.fr/~gamboa/">Fabrice Gamboa</a><br><a href="https://jmltoulouse.github.io/jmloubes/">Jean-Michel Loubes</a></dd></div>
+  <div><dt>Supervisors at EDF</dt><dd><a href="https://bousquet-n.github.io/research/">Nicolas Bousquet</a><br><a href="https://josephmure.wordpress.com/">Joseph Muré</a></dd></div>
 </dl>
 
 <section class="content-section" aria-labelledby="news-heading">
