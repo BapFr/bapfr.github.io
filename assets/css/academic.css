@@ -59,10 +59,8 @@ strong { color: var(--text); font-weight: 550; }
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner, .site-shell, .footer-inner { width: min(1104px, calc(100% - 96px)); margin-inline: auto; }
 .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-.wordmark { display: inline-flex; align-items: center; gap: 14px; color: var(--text); white-space: nowrap; }
+.wordmark { display: inline-flex; align-items: center; color: var(--text); white-space: nowrap; }
 .wordmark:hover { color: var(--text); text-decoration: none; }
-.monogram { font-size: 29px; font-weight: 650; letter-spacing: -.075em; line-height: 1; }
-.monogram span { color: var(--blue); }
 .wordmark-name { font-size: 13px; color: var(--muted); letter-spacing: .01em; }
 .site-nav { display: flex; gap: 29px; align-items: center; }
 .site-nav a { position: relative; padding: 32px 0; font-size: 13px; font-weight: 500; color: var(--muted); }
@@ -178,7 +176,6 @@ strong { color: var(--text); font-weight: 550; }
   .site-shell { grid-template-columns: 184px minmax(0, 1fr); column-gap: 42px; padding-top: 48px; }
   .portrait { width: 184px; height: 196px; }
   .site-nav { gap: 23px; }
-  .wordmark-name { display: none; }
   .research-topics { gap: 18px; }
 }
 @media (max-width: 720px) {
@@ -188,7 +185,6 @@ strong { color: var(--text); font-weight: 550; }
   .site-nav { gap: 15px; }
   .theme-toggle { width: 28px; height: 28px; margin-right: -5px; }
   .site-nav a { font-size: 11px; padding-block: 25px; }
-  .monogram { font-size: 26px; }
   .site-shell { display: block; padding-top: 32px; padding-bottom: 56px; }
   .profile-inner { position: static; display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 23px; align-items: start; border-bottom: 1px solid var(--line); padding-bottom: 26px; margin-bottom: 32px; }
   .portrait-link { margin: 0; }
@@ -245,11 +241,16 @@ strong { color: var(--text); font-weight: 550; }
   .footer-inner p > span:last-child { display: block; }
   .footer-separator { display: none; }
 }
+@media (max-width: 480px) {
+  .header-inner { flex-wrap: wrap; gap: 0; }
+  .wordmark { width: 100%; padding-top: 16px; }
+  .site-nav { width: 100%; justify-content: space-between; }
+  .site-nav a { padding-block: 14px; }
+}
 @media (max-width: 360px) {
   .header-inner, .site-shell, .footer-inner { width: calc(100% - 32px); }
   .site-nav { gap: 10px; }
   .site-nav a { font-size: 10px; }
-  .header-inner { gap: 13px; }
   .profile-inner { column-gap: 17px; }
   .advisors { grid-template-columns: 1fr; gap: 12px; }
 }
